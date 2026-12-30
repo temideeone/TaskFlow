@@ -36,7 +36,7 @@ The following technologies were used in developing TaskFlow:
 | JavaScript | Interactive features |
 | Git | Version control |
 | GitHub | Source code repository |
-| Render | Planned web hosting platform |
+| Render | web hosting platform |
 
 ## 3. How to Run the Application Locally
 
@@ -102,34 +102,31 @@ You can now register an account and start using TaskFlow.
 
 ## 4. Hosting and Deployment
 
-TaskFlow is being prepared for deployment using Render.
+TaskFlow is being deployed using Render.
 
-The source code will be maintained on GitHub, and Render will be used to host the live web application.
+The source code will be maintained on GitHub, and Render is used to host the live web application.
 
-The production hosting configuration, including database and static-file settings, will be completed during deployment.
+The production hosting configuration, including database and static-file settings are completed.
 
-**Live Application URL:** To be added after successful deployment.
+**Live Application URL:** https://taskflow-33gj.onrender.com
 
-**GitHub Repository:** To be added after repository creation.
+**GitHub Repository:** https://github.com/temideeone/TaskFlow
 
 ## 5. Known Issues and Limitations
 
 The following limitations are currently known:
 
-- SQLite is used for local development. A production database will be configured during deployment.
 - The application requires an internet connection when accessing the hosted version.
-- The application has been tested locally, but production deployment testing is still pending.
 - Password recovery and email verification are not currently implemented.
 
 No outstanding Django system-check errors were identified during the latest local check.
 
 ## 6. Project Status
 
-The main application features have been implemented and tested locally.
+The main application features have been implemented and tested locally and in production.
 
 Registration, login, task management, dashboard statistics and theme switching are working as expected.
 
-The next stage is GitHub repository setup and deployment.
 
 ---
 
