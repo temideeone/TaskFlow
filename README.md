@@ -112,6 +112,12 @@ The production hosting configuration, including database and static-file setting
 
 **GitHub Repository:** https://github.com/temideeone/TaskFlow
 
+###    Test run the app
+
+ **userName  teamnaija001
+
+ **pasword:Giftedteam001
+
 ## 5. Known Issues and Limitations
 
 The following limitations are currently known:
@@ -139,3 +145,4 @@ Registration, login, task management, dashboard statistics and theme switching a
 **Frontend:** HTML, CSS and JavaScript
 
 **Developer:** Teamnaija001
+
